@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        .one {
+          
+           color: rgb(1, 9, 99); 
+        }
+        * {
+            background-color: rgba(221, 228, 234, 0.82);
+        }
+        .two {
+            color: rgb(45, 6, 124);
+        }
+    </style>
+</head>
+<body>
+  <center>
+    <h1 class="one"><u>Student Registration Form</u></h1>
+  </center>   
+
+  <form id="studentForm" class="two">
+    <label>Name :</label> 
+    <input id="name" placeholder="enter your name"><br><br>
+
+    <label>Email:</label> 
+    <input id="email" type="email" placeholder="enter your email"><br><br>
+
+    <label>Department :</label>
+    <select>
+      <option>IT</option>
+      <option>CSE</option>
+      <option>MECH</option>
+      <option>CIVIL</option>
+      <option>CS-BS</option>
+      <option>ECE</option>
+    </select><br><br>
+
+    <label>Year</label>
+    <select>
+      <option>I</option>
+      <option>II</option>
+      <option>III</option>
+    </select><br><br>
+
+    <label>Section</label>
+    <select>
+      <option>A</option>
+      <option>B</option>
+      <option>C</option>
+    </select><br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="Gender">Male
+    <input type="radio" name="Gender">Female<br><br>
+
+    <label>Course: </label>
+    <select>
+      <option>Joy of computing using python</option>
+      <option>Java Programming</option>
+      <option>C Programming</option>
+      <option>Aptitude</option>
+    </select><br><br>
+
+    <label>Start Date: </label>
+    <input type="date"><br><br>
+
+    <label>End Date</label>
+    <input type="date"><br><br>
+
+    <input type="checkbox"> I agree and continue<br><br>
+
+    <button type="submit" style="color: white; background-color: rgb(61, 61, 252); border-radius: 2px;">Submit</button>
+  </form>
+
+  <script>
+    document.getElementById("studentForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      let name = document.getElementById("name").value.trim();
+      let email = document.getElementById("email").value.trim();
+
+      if (name === "" || email === "") {
+        alert("Please fill all details");
+        return;
+      }
+
+      alert("Registration Successful");
+    });
+  </script>
+</body>
+</html>
